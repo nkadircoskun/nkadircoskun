@@ -35,7 +35,7 @@ Windows desktop application. Electron · React · TypeScript · SQLite · Vitest
 
 - **Ready:** PERSONAL. Staff records and a weekly or monthly rota in one click, within the labour budget and checked against AZG, ARG and the Kollektivvertrag. Leave and sick days update the rota straight away.
 - **In development:** WARROOM (one screen with live alerts), STOCK (stock, ordering, food cost), KAPITÄN (an AI assistant that answers only from verified data), FINANCE.
-- **Looking for pilot restaurants:** the first 10 venues in Austria use it free for one year → [nkadirc.com/gastrorix-pilot](https://nkadirc.com/gastrorix-pilot/)
+- **Looking for pilot restaurants:** the first 10 venues in Austria use it free for 6 months, then with 30 % off the first licence year → [nkadirc.com/gastrorix-pilot](https://nkadirc.com/gastrorix-pilot/)
 
 ### gastroaustria.at · knowledge site for hospitality workers in Austria · live
 
