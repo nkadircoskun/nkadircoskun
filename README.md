@@ -33,7 +33,7 @@ I own the product end to end: the domain rules, the specification, the architect
 
 Windows desktop application. Electron · React · TypeScript · SQLite · Vitest · Playwright · GitHub Actions
 
-One program, seven modules, one shared data base. It works alongside the till.
+One program, seven modules, one shared database. It works alongside the till.
 
 - **PERSONAL:** staff records and a weekly or monthly rota in one click, within the labour budget and checked against AZG, ARG and the Kollektivvertrag. Leave and sick days update the rota straight away.
 - **WARROOM:** one screen with live alerts from every module, modelled on a security operations centre.
