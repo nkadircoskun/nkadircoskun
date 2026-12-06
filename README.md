@@ -33,9 +33,13 @@ I own the product end to end: the domain rules, the specification, the architect
 
 Windows desktop application. Electron · React · TypeScript · SQLite · Vitest · Playwright · GitHub Actions
 
-- **Built:** PERSONAL. Staff records and a weekly or monthly rota in one click, within the labour budget and checked against AZG, ARG and the Kollektivvertrag. Leave and sick days update the rota straight away.
-- **In development:** WARROOM (one screen with live alerts), STOCK (stock, ordering, food cost), KAPITÄN (an AI assistant that answers only from verified data), FINANCE.
-- **More:** what Gastrorix does, module by module → [nkadirc.com/gastrorix](https://nkadirc.com/gastrorix/)
+One program, seven modules, one shared data base. It works alongside the till.
+
+- **PERSONAL:** staff records and a weekly or monthly rota in one click, within the labour budget and checked against AZG, ARG and the Kollektivvertrag. Leave and sick days update the rota straight away.
+- **WARROOM:** one screen with live alerts from every module, modelled on a security operations centre.
+- **STOCK · OPERATION · FINANCE:** ordering and food cost, the running service day, invoices and cash for the tax adviser.
+- **ANALYSE & DER KAPITÄN · DATA:** reports across all modules and an AI assistant that answers only from verified data, built on cleaned till data.
+- **More:** every module explained with graphics → [nkadirc.com/gastrorix](https://nkadirc.com/gastrorix/)
 
 ### gastroaustria.at · knowledge site for hospitality workers in Austria · live
 
